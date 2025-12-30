@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFarm - Kendalikan Tanamanmu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="navbar container">
+        <h1>SmartFarm</h1>
+        <nav>
+            <a href="#features">Fitur</a>
+            <a href="#demo">Demo</a>
+            <a href="#pricing">Harga</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </div>
+</header>
+
+<section id="hero">
+    <div class="hero-content container">
+        <div class="hero-text fade-in">
+            <h2>Kendalikan Tanamanmu dari HP</h2>
+            <p>SmartFarm menghadirkan IoT untuk penyiraman otomatis, pemantauan kelembaban, dan kontrol penuh tanaman di rumah atau kebunmu.</p>
+            <a href="#contact" class="btn">Pesan Sekarang</a>
+        </div>
+        <div class="hero-image fade-in">
+            <img src="assets/img/6159-1024x682.jpg" alt="SmartFarm IoT">
+        </div>
+    </div>
+</section>
+
+<section id="features">
+    <div class="container">
+        <h3 class="section-title fade-in">Fitur Unggulan</h3>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <h4>Penyiraman Otomatis</h4>
+                <p>Jadwal penyiraman sesuai kebutuhan tanaman, hemat air dan waktu.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <h4>Sensor Kelembaban Real-Time</h4>
+                <p>Notifikasi otomatis ketika tanaman perlu disiram.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <h4>Dashboard Interaktif</h4>
+                <p>Visualisasi status semua tanaman dalam satu halaman.</p>
+            </div>
+            <div class="feature-card fade-in">
+                <h4>Integrasi Smart Home</h4>
+                <p>Hubungkan dengan lampu, pompa, dan perangkat IoT lain untuk otomatisasi penuh.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="demo">
+    <div class="container">
+        <h3 class="section-title fade-in">Demo Penyiraman Tanaman</h3>
+        <div class="demo-grid fade-in">
+            <div class="plant" id="plant1">
+                <div class="plant-leaf"></div>
+                <button class="btn" onclick="sprayWater('plant1')">Siram</button>
+            </div>
+            <div class="plant" id="plant2">
+                <div class="plant-leaf"></div>
+                <button class="btn" onclick="sprayWater('plant2')">Siram</button>
+            </div>
+            <div class="plant" id="plant3">
+                <div class="plant-leaf"></div>
+                <button class="btn" onclick="sprayWater('plant3')">Siram</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="pricing">
+    <div class="container">
+        <h3 class="section-title fade-in">Paket & Harga</h3>
+        <div class="pricing-grid">
+            <div class="pricing-card fade-in">
+                <h4>Starter</h4>
+                <p class="price">$79</p>
+                <ul>
+                    <li>1 Sensor Tanah</li>
+                    <li>Penyiraman Otomatis</li>
+                    <li>Notifikasi HP</li>
+                </ul>
+                <a href="#contact" class="btn">Beli Paket</a>
+            </div>
+            <div class="pricing-card fade-in featured">
+                <h4>Pro</h4>
+                <p class="price">$149</p>
+                <ul>
+                    <li>3 Sensor Tanah</li>
+                    <li>Penyiraman Otomatis & Manual</li>
+                    <li>Dashboard Interaktif</li>
+                </ul>
+                <a href="#contact" class="btn">Beli Paket</a>
+            </div>
+            <div class="pricing-card fade-in">
+                <h4>Ultimate</h4>
+                <p class="price">$249</p>
+                <ul>
+                    <li>5 Sensor Tanah</li>
+                    <li>Integrasi Smart Home</li>
+                    <li>Support 24/7</li>
+                </ul>
+                <a href="#contact" class="btn">Beli Paket</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="container fade-in">
+        <h3 class="section-title">Hubungi Kami</h3>
+        <form>
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan" required></textarea>
+            <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    &copy; 2025 SmartFarm. Semua hak cipta dilindungi.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
